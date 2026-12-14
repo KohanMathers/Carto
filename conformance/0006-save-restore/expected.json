@@ -1,0 +1,406 @@
+[
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "a",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.a.1",
+      "args": {
+       "r": 6
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.a.1",
+      "args": {
+       "r": 6
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.a.2",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.a.4",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.a.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.a.4",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.a.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.a.4",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.a.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.a.4",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.a.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "a",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.a.1",
+      "args": {
+       "r": 3
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.a.1",
+      "args": {
+       "r": 3
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.a.3",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.a.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [
+   {
+    "kind": "rejected",
+    "reason": "step: track 'main' is not at a node or beat"
+   }
+  ],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.a.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.a.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.a.6",
+      "args": {
+       "count": 1,
+       "n": 3
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": true,
+  "notices": [
+   {
+    "kind": "trackEnded",
+    "reason": "end",
+    "track": "main",
+    "value": null
+   }
+  ],
+  "pending": []
+ },
+ {
+  "ended": true,
+  "notices": [
+   {
+    "kind": "rejected",
+    "reason": "the session has ended"
+   }
+  ],
+  "pending": []
+ }
+]

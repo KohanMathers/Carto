@@ -1,0 +1,316 @@
+{
+ "version": 1,
+ "scopes": {
+  "game.quests.cellar.cellar_rats.accepted": {
+   "next": 2,
+   "strings": [
+    {
+     "id": "game.quests.cellar.cellar_rats.accepted.1",
+     "ordinal": 1,
+     "hash": "99c1c6"
+    }
+   ]
+  },
+  "game.quests.cellar.cellar_rats.hunting": {
+   "next": 2,
+   "strings": [
+    {
+     "id": "game.quests.cellar.cellar_rats.hunting.1",
+     "ordinal": 1,
+     "hash": "b33e03"
+    }
+   ]
+  },
+  "game.quests.cellar.cellar_rats.in_cellar": {
+   "next": 2,
+   "strings": [
+    {
+     "id": "game.quests.cellar.cellar_rats.in_cellar.1",
+     "ordinal": 1,
+     "hash": "0733c8"
+    }
+   ]
+  },
+  "game.quests.cellar.cellar_rats.cleared": {
+   "next": 2,
+   "strings": [
+    {
+     "id": "game.quests.cellar.cellar_rats.cleared.1",
+     "ordinal": 1,
+     "hash": "c2451f"
+    }
+   ]
+  },
+  "game.tavern.tavern.entry": {
+   "next": 5,
+   "strings": [
+    {
+     "id": "game.tavern.tavern.entry.1",
+     "ordinal": 1,
+     "hash": "da2e38"
+    },
+    {
+     "id": "game.tavern.tavern.entry.2",
+     "ordinal": 2,
+     "hash": "ddf732"
+    },
+    {
+     "id": "game.tavern.tavern.entry.3",
+     "ordinal": 3,
+     "hash": "ae6d19"
+    },
+    {
+     "id": "game.tavern.tavern.entry.4",
+     "ordinal": 4,
+     "hash": "fea133"
+    }
+   ]
+  },
+  "game.tavern.tavern.menu": {
+   "next": 9,
+   "strings": [
+    {
+     "id": "game.tavern.tavern.menu.1",
+     "ordinal": 1,
+     "hash": "61b1af"
+    },
+    {
+     "id": "game.tavern.tavern.menu.2",
+     "ordinal": 2,
+     "hash": "5f1686"
+    },
+    {
+     "id": "game.tavern.tavern.menu.3",
+     "ordinal": 3,
+     "hash": "3881d1"
+    },
+    {
+     "id": "game.tavern.tavern.menu.4",
+     "ordinal": 4,
+     "hash": "804958"
+    },
+    {
+     "id": "game.tavern.tavern.menu.5",
+     "ordinal": 5,
+     "hash": "98d922"
+    },
+    {
+     "id": "game.tavern.tavern.menu.6",
+     "ordinal": 6,
+     "hash": "5609fb"
+    },
+    {
+     "id": "game.tavern.tavern.menu.7",
+     "ordinal": 7,
+     "hash": "0d0e64"
+    },
+    {
+     "id": "game.tavern.tavern.menu.8",
+     "ordinal": 8,
+     "hash": "2b687d"
+    }
+   ]
+  },
+  "game.tavern.tavern.about": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "game.tavern.tavern.about.1",
+     "ordinal": 1,
+     "hash": "a35cd2"
+    },
+    {
+     "id": "game.tavern.tavern.about.2",
+     "ordinal": 2,
+     "hash": "be59ea"
+    }
+   ]
+  },
+  "game.tavern.tavern.rumors": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "game.tavern.tavern.rumors.1",
+     "ordinal": 1,
+     "hash": "7580c9"
+    },
+    {
+     "id": "game.tavern.tavern.rumors.2",
+     "ordinal": 2,
+     "hash": "a7f0f0"
+    }
+   ]
+  },
+  "game.tavern.tavern.rats_offer": {
+   "next": 4,
+   "strings": [
+    {
+     "id": "game.tavern.tavern.rats_offer.1",
+     "ordinal": 1,
+     "hash": "eeb4cc"
+    },
+    {
+     "id": "game.tavern.tavern.rats_offer.2",
+     "ordinal": 2,
+     "hash": "d85031"
+    },
+    {
+     "id": "game.tavern.tavern.rats_offer.3",
+     "ordinal": 3,
+     "hash": "6fae59"
+    }
+   ]
+  },
+  "game.tavern.tavern.reward": {
+   "next": 2,
+   "strings": [
+    {
+     "id": "game.tavern.tavern.reward.1",
+     "ordinal": 1,
+     "hash": "aa761d"
+    }
+   ]
+  },
+  "game.tavern.tavern.farewell": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "game.tavern.tavern.farewell.1",
+     "ordinal": 1,
+     "hash": "8585ce"
+    },
+    {
+     "id": "game.tavern.tavern.farewell.2",
+     "ordinal": 2,
+     "hash": "48c671"
+    }
+   ]
+  },
+  "setup.install.installer.confirm_cancel.ask": {
+   "next": 4,
+   "strings": [
+    {
+     "id": "setup.install.installer.confirm_cancel.ask.1",
+     "ordinal": 1,
+     "hash": "700c16"
+    },
+    {
+     "id": "setup.install.installer.confirm_cancel.ask.2",
+     "ordinal": 2,
+     "hash": "85a39a"
+    },
+    {
+     "id": "setup.install.installer.confirm_cancel.ask.3",
+     "ordinal": 3,
+     "hash": "1ea442"
+    }
+   ]
+  },
+  "setup.install.installer.welcome": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "setup.install.installer.welcome.1",
+     "ordinal": 1,
+     "hash": "0e2226"
+    },
+    {
+     "id": "setup.install.installer.welcome.2",
+     "ordinal": 2,
+     "hash": "26b379"
+    }
+   ]
+  },
+  "setup.install.installer.location": {
+   "next": 6,
+   "strings": [
+    {
+     "id": "setup.install.installer.location.1",
+     "ordinal": 1,
+     "hash": "af4789"
+    },
+    {
+     "id": "setup.install.installer.location.2",
+     "ordinal": 2,
+     "hash": "74ccd4"
+    },
+    {
+     "id": "setup.install.installer.location.3",
+     "ordinal": 3,
+     "hash": "bf2f4a"
+    },
+    {
+     "id": "setup.install.installer.location.4",
+     "ordinal": 4,
+     "hash": "007e44"
+    },
+    {
+     "id": "setup.install.installer.location.5",
+     "ordinal": 5,
+     "hash": "4423a8"
+    }
+   ]
+  },
+  "setup.install.installer.components": {
+   "next": 4,
+   "strings": [
+    {
+     "id": "setup.install.installer.components.1",
+     "ordinal": 1,
+     "hash": "a150ce"
+    },
+    {
+     "id": "setup.install.installer.components.2",
+     "ordinal": 2,
+     "hash": "a2eb4f"
+    },
+    {
+     "id": "setup.install.installer.components.3",
+     "ordinal": 3,
+     "hash": "063daf"
+    }
+   ]
+  },
+  "setup.install.installer.privacy": {
+   "next": 5,
+   "strings": [
+    {
+     "id": "setup.install.installer.privacy.1",
+     "ordinal": 1,
+     "hash": "54a57c"
+    },
+    {
+     "id": "setup.install.installer.privacy.2",
+     "ordinal": 2,
+     "hash": "9c2a0c"
+    },
+    {
+     "id": "setup.install.installer.privacy.3",
+     "ordinal": 3,
+     "hash": "04c2c1"
+    },
+    {
+     "id": "setup.install.installer.privacy.4",
+     "ordinal": 4,
+     "hash": "497807"
+    }
+   ]
+  },
+  "setup.install.installer.summary": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "setup.install.installer.summary.1",
+     "ordinal": 1,
+     "hash": "bda18b"
+    },
+    {
+     "id": "setup.install.installer.summary.2",
+     "ordinal": 2,
+     "hash": "be728b"
+    }
+   ]
+  }
+ },
+ "retired": []
+}

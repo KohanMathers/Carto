@@ -1,0 +1,26 @@
+pub type Roll
+    a: Int
+    b: Bool
+    c: String
+
+pub type Say
+    text: Text
+
+pub map main
+    node loop
+        Roll(a: random_int(1, 100), b: chance(0.5), c: pick(["x", "y", "z"]))
+        vary random
+            - (3) Say("common")
+            - (1) Say("rare")
+        vary shuffle
+            - Say("s1")
+            - Say("s2")
+            - Say("s3")
+        vary cycle
+            - Say("c1")
+            - Say("c2")
+        vary once
+            - Say("o1")
+        choice
+            > "again" -> loop
+            > "stop" -> end

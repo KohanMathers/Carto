@@ -1,0 +1,26 @@
+pub type Say
+    text: Text
+
+event ping
+
+pub state
+    count: Int = 0
+
+pub map main
+    local
+        seen: List<String> = []
+    node a
+        set seen += ["a"]
+        Say("roll {r = random_int(1, 6)}")
+        vary cycle
+            - Say("x")
+            - Say("y")
+        on ping
+            set count += 1
+            set seen += ["p"]
+            -> stay
+        choice
+            > once "again" -> a
+            > "done"
+                Say("{n = len(seen)} {count}")
+                -> end

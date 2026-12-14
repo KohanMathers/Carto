@@ -1,0 +1,24 @@
+pub type Say
+    text: Text
+
+pub state
+    gold: Int = 3
+
+pub map main
+    node menu
+        choice
+            > "Buy" requires gold >= 5 else "Too poor"
+                -> menu
+            > once "Ask" -> menu
+            > "Secret" if gold > 100 -> menu
+            > "Earn"
+                set gold += 2
+                -> menu
+            > "Leave" -> fallback_test
+    node fallback_test
+        choice
+            > once "Only once" -> fallback_test
+            > else -> done
+    node done
+        Say("bye")
+        -> end

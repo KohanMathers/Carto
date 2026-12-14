@@ -1,0 +1,475 @@
+{
+ "format": "carto-ir/1",
+ "project": {
+  "name": "0007-tracks",
+  "version": "1.0.0"
+ },
+ "hash": "sha256:9ddeec18ff62d58f8b658353bf686722dce9b403591ac8711f12a51ad997a562",
+ "types": {
+  "test.Say": {
+   "kind": "record",
+   "fields": [
+    {
+     "name": "text",
+     "type": "Text"
+    }
+   ],
+   "attrs": {}
+  }
+ },
+ "enums": {},
+ "data": {},
+ "tables": {},
+ "state": [
+  {
+   "name": "test.done",
+   "type": "Bool",
+   "init": false,
+   "shared": true,
+   "pub": true
+  },
+  {
+   "name": "test.ticks",
+   "type": "Int",
+   "init": 0,
+   "shared": true,
+   "pub": true
+  }
+ ],
+ "externs": {},
+ "events": {
+  "test.claim": {
+   "params": [],
+   "exclusive": true
+  },
+  "test.signal": {
+   "params": [
+    {
+     "name": "n",
+     "type": "Int"
+    }
+   ],
+   "exclusive": false
+  },
+  "test.tick": {
+   "params": [],
+   "exclusive": false
+  }
+ },
+ "tracks": {
+  "test.high": {
+   "map": "test.worker",
+   "keyed": false,
+   "background": false,
+   "priority": 5
+  },
+  "test.keyed": {
+   "map": "test.helper",
+   "keyed": true,
+   "background": false,
+   "priority": 0
+  },
+  "test.low": {
+   "map": "test.worker",
+   "keyed": false,
+   "background": false,
+   "priority": 0
+  }
+ },
+ "maps": {
+  "test.helper": {
+   "params": [
+    {
+     "name": "name",
+     "type": "String"
+    }
+   ],
+   "returns": null,
+   "locals": [],
+   "entry": "wait",
+   "order": [
+    "wait"
+   ],
+   "nodes": {
+    "wait": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [],
+     "body": [
+      {
+       "op": "await",
+       "until": {
+        "var": "test.done"
+       }
+      },
+      {
+       "op": "beat",
+       "type": "test.Say",
+       "fields": {
+        "text": {
+         "text": "test.helper.wait.1",
+         "args": {
+          "name": {
+           "local": "name"
+          }
+         }
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "goto",
+       "target": {
+        "end": null
+       }
+      }
+     ],
+     "op_hash": "86d824c87e427c4e",
+     "ownHandlers": false
+    }
+   },
+   "bubble": []
+  },
+  "test.main": {
+   "params": [],
+   "returns": null,
+   "locals": [],
+   "entry": "start",
+   "order": [
+    "start"
+   ],
+   "nodes": {
+    "start": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [],
+     "body": [
+      {
+       "op": "spawn",
+       "track": "test.low",
+       "args": {}
+      },
+      {
+       "op": "spawn",
+       "track": "test.high",
+       "args": {}
+      },
+      {
+       "op": "spawn",
+       "track": "test.keyed",
+       "key": {
+        "lit": "a"
+       },
+       "args": {
+        "name": {
+         "lit": "a"
+        }
+       }
+      },
+      {
+       "op": "spawn",
+       "track": "test.keyed",
+       "key": {
+        "lit": "b"
+       },
+       "args": {
+        "name": {
+         "lit": "b"
+        }
+       }
+      },
+      {
+       "op": "beat",
+       "type": "test.Say",
+       "fields": {
+        "text": {
+         "text": "test.main.start.1",
+         "args": {
+          "k": {
+           "fn": "len",
+           "args": [
+            {
+             "fn": "running_keys",
+             "args": [
+              {
+               "track": "test.keyed",
+               "key": null
+              }
+             ]
+            }
+           ]
+          }
+         }
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "join",
+       "track": "test.low",
+       "bind": "r"
+      },
+      {
+       "op": "beat",
+       "type": "test.Say",
+       "fields": {
+        "text": {
+         "text": "test.main.start.2",
+         "args": {
+          "v": {
+           "op": "??",
+           "args": [
+            {
+             "local": "r"
+            },
+            {
+             "lit": -1
+            }
+           ]
+          }
+         }
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "stop",
+       "track": "test.keyed",
+       "key": "*"
+      },
+      {
+       "op": "goto",
+       "target": {
+        "end": null
+       }
+      }
+     ],
+     "op_hash": "0cc0436ab486116f",
+     "ownHandlers": false
+    }
+   },
+   "bubble": []
+  },
+  "test.worker": {
+   "params": [],
+   "returns": "Int",
+   "locals": [],
+   "entry": "idle",
+   "order": [
+    "idle",
+    "finish"
+   ],
+   "nodes": {
+    "idle": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "test.tick",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "set",
+         "place": {
+          "root": {
+           "var": "test.ticks"
+          },
+          "path": []
+         },
+         "operator": "+=",
+         "value": {
+          "lit": 1
+         },
+         "t": "Int"
+        },
+        {
+         "op": "raise",
+         "event": "test.signal",
+         "args": {
+          "n": {
+           "var": "test.ticks"
+          }
+         }
+        },
+        {
+         "op": "goto",
+         "target": {
+          "stay": true
+         }
+        }
+       ],
+       "origin": "node",
+       "id": "test.worker.h1"
+      },
+      {
+       "on": "test.claim",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "beat",
+         "type": "test.Say",
+         "fields": {
+          "text": {
+           "text": "test.worker.idle.1",
+           "args": {
+            "t": {
+             "fn": "current_track",
+             "args": []
+            }
+           }
+          }
+         },
+         "tags": [],
+         "meta": {}
+        },
+        {
+         "op": "goto",
+         "target": {
+          "node": "idle"
+         }
+        }
+       ],
+       "origin": "node",
+       "id": "test.worker.h2"
+      },
+      {
+       "on": "test.signal",
+       "bind": [
+        "n"
+       ],
+       "guard": {
+        "op": ">=",
+        "args": [
+         {
+          "local": "n"
+         },
+         {
+          "lit": 3
+         }
+        ]
+       },
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "node": "finish"
+         }
+        }
+       ],
+       "origin": "node",
+       "id": "test.worker.h3"
+      }
+     ],
+     "body": [],
+     "op_hash": "117b1bc7da79e21e",
+     "ownHandlers": true
+    },
+    "finish": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [],
+     "body": [
+      {
+       "op": "set",
+       "place": {
+        "root": {
+         "var": "test.done"
+        },
+        "path": []
+       },
+       "operator": "=",
+       "value": {
+        "lit": true
+       }
+      },
+      {
+       "op": "goto",
+       "target": {
+        "end": {
+         "var": "test.ticks"
+        }
+       }
+      }
+     ],
+     "op_hash": "72617f19bcea22dd",
+     "ownHandlers": false
+    }
+   },
+   "bubble": []
+  }
+ },
+ "strings": {
+  "test.helper.wait.1": {
+   "source": "helper {name} sees done",
+   "placeholders": [
+    "name"
+   ],
+   "context": {
+    "node": "wait",
+    "file": "src/test.carto",
+    "line": 35
+   },
+   "hash": "d285a6"
+  },
+  "test.main.start.1": {
+   "source": "spawned {k}",
+   "placeholders": [
+    "k"
+   ],
+   "context": {
+    "node": "start",
+    "file": "src/test.carto",
+    "line": 44
+   },
+   "hash": "197de7"
+  },
+  "test.main.start.2": {
+   "source": "low returned {v}",
+   "placeholders": [
+    "v"
+   ],
+   "context": {
+    "node": "start",
+    "file": "src/test.carto",
+    "line": 46
+   },
+   "hash": "fd30d4"
+  },
+  "test.worker.idle.1": {
+   "source": "claimed by {t}",
+   "placeholders": [
+    "t"
+   ],
+   "context": {
+    "node": "idle",
+    "file": "src/test.carto",
+    "line": 25
+   },
+   "hash": "56b620"
+  }
+ },
+ "entries": [
+  "test.main"
+ ],
+ "docs": {},
+ "migrations": [],
+ "runtime": {
+  "max_call_depth": 64,
+  "step_budget": 10000,
+  "settle_rounds": 32,
+  "max_tracks": 256
+ }
+}

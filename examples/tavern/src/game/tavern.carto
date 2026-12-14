@@ -1,0 +1,86 @@
+module game.tavern
+
+import game.cast.{Line, Narration, greta, player}
+import game.items.items
+import game.quests.cellar.{cellar, rats_cleared}
+
+pub state
+    gold: Int in 0..99999 = 20
+    reputation: Int = 0
+    knows_greta: Bool = false
+    heard_rats: Bool = false
+    reward_given: Bool = false
+
+@explore(1, 7)
+extern query player_level() -> Int
+extern action play_sfx(id: String)
+
+event leave
+event quest_accepted(quest: String)
+
+fn can_afford(price: Int) -> Bool = gold >= price
+
+pub map tavern
+    on leave -> end
+
+    node entry
+        Narration("Warm light and the smell of bread.")
+        if knows_greta
+            vary cycle
+                - greta (happy): "Back again?"
+                - greta: "The usual?"
+        else
+            greta: "Welcome, stranger. First time in Millbrook?"
+            set knows_greta = true
+        -> menu
+
+    node menu
+        when rats_cleared and not reward_given -> reward
+        choice
+            > "Buy an ale ({items.ale.price}g)" requires can_afford(items.ale.price) else "Not enough gold"
+                set gold -= items.ale.price
+                do play_sfx("coin")
+                greta: "Coming right up."
+                -> menu
+            > once "Who are you?" -> about
+            > "Heard any rumors?" if reputation >= 10 or heard_rats -> rumors
+            > "[Intimidate] Tell me what you know." requires player_level() >= 5 else "Level 5" #hostile
+                set reputation -= 5
+                -> rumors
+            > "Goodbye." -> farewell
+
+    node about
+        greta: "Greta. I've run this place for twenty years."
+        greta (sad): "Since my husband passed."
+        -> menu
+
+    node rumors
+        vary random
+            - (3) greta: "Nothing much. Quiet week."
+            - (1)
+                greta: "Rats in the cellar again. Big ones."
+                set heard_rats = true
+        if heard_rats and not running(cellar) and not rats_cleared
+            -> rats_offer
+        -> menu
+
+    node rats_offer
+        choice
+            > "I'll deal with them."
+                raise quest_accepted(quest: "cellar")
+                spawn cellar if not running(cellar)
+                greta (happy): "Bless you."
+                -> menu
+            > "Not my problem." -> menu
+
+    node reward
+        greta (happy): "You cleared the cellar! Here, take this."
+        set gold += 50
+        set reputation += 20
+        set reward_given = true
+        -> menu
+
+    node farewell
+        greta: "Safe roads, {player.name}." if reputation >= 0
+        greta (angry): "And don't come back." if reputation < 0
+        -> end

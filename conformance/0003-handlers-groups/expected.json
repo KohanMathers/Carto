@@ -1,0 +1,385 @@
+[
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "one",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.one.1",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [
+     "test.next",
+     "test.back",
+     "test.hit",
+     "test.poke"
+    ],
+    "kind": "waiting",
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [
+     "test.next",
+     "test.back",
+     "test.hit",
+     "test.poke"
+    ],
+    "kind": "waiting",
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "two",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.two.1",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [
+     "test.hit",
+     "test.next",
+     "test.back",
+     "test.poke"
+    ],
+    "kind": "waiting",
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [
+     "test.hit",
+     "test.next",
+     "test.back",
+     "test.poke"
+    ],
+    "kind": "waiting",
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [
+     "test.hit",
+     "test.next",
+     "test.back",
+     "test.poke"
+    ],
+    "kind": "waiting",
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [
+   {
+    "kind": "rejected",
+    "reason": "step: track 'main' is not at a node or beat"
+   }
+  ],
+  "pending": [
+   {
+    "events": [
+     "test.hit",
+     "test.next",
+     "test.back",
+     "test.poke"
+    ],
+    "kind": "waiting",
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [
+   {
+    "kind": "rejected",
+    "reason": "step: track 'main' is not at a node or beat"
+   }
+  ],
+  "pending": [
+   {
+    "events": [
+     "test.hit",
+     "test.next",
+     "test.back",
+     "test.poke"
+    ],
+    "kind": "waiting",
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "one",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.one.1",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [
+     "test.next",
+     "test.back",
+     "test.hit",
+     "test.poke"
+    ],
+    "kind": "waiting",
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "two",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.two.1",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [
+     "test.hit",
+     "test.next",
+     "test.back",
+     "test.poke"
+    ],
+    "kind": "waiting",
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [
+   {
+    "kind": "rejected",
+    "reason": "send: unknown event 'test.nope'"
+   }
+  ],
+  "pending": [
+   {
+    "events": [
+     "test.hit",
+     "test.next",
+     "test.back",
+     "test.poke"
+    ],
+    "kind": "waiting",
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "three",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.three.1",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [
+     "test.next",
+     "test.back",
+     "test.hit",
+     "test.poke"
+    ],
+    "kind": "waiting",
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": true,
+  "notices": [
+   {
+    "kind": "trackEnded",
+    "reason": "end",
+    "track": "main",
+    "value": null
+   }
+  ],
+  "pending": []
+ }
+]

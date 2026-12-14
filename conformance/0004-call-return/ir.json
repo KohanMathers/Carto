@@ -1,0 +1,345 @@
+{
+ "format": "carto-ir/1",
+ "project": {
+  "name": "0004-call-return",
+  "version": "1.0.0"
+ },
+ "hash": "sha256:ffe7c4bb3955fc4b3e35002cac122e119a3f8e5d9a46213964c8a72716b6f776",
+ "types": {
+  "test.Say": {
+   "kind": "record",
+   "fields": [
+    {
+     "name": "text",
+     "type": "Text"
+    }
+   ],
+   "attrs": {}
+  }
+ },
+ "enums": {},
+ "data": {},
+ "tables": {},
+ "state": [],
+ "externs": {},
+ "events": {
+  "test.bail": {
+   "params": [],
+   "exclusive": false
+  }
+ },
+ "tracks": {},
+ "maps": {
+  "test.main": {
+   "params": [],
+   "returns": null,
+   "locals": [],
+   "entry": "start",
+   "order": [
+    "start"
+   ],
+   "nodes": {
+    "start": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "test.bail",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "test.main.h1"
+      }
+     ],
+     "body": [
+      {
+       "op": "call",
+       "map": "test.shop",
+       "args": {
+        "price": {
+         "lit": 4
+        }
+       },
+       "bind": "a"
+      },
+      {
+       "op": "beat",
+       "type": "test.Say",
+       "fields": {
+        "text": {
+         "text": "test.main.start.1",
+         "args": {
+          "n": {
+           "op": "??",
+           "args": [
+            {
+             "local": "a"
+            },
+            {
+             "lit": -1
+            }
+           ]
+          }
+         }
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "call",
+       "map": "test.shop",
+       "args": {
+        "price": {
+         "lit": 9
+        }
+       },
+       "bind": "b"
+      },
+      {
+       "op": "beat",
+       "type": "test.Say",
+       "fields": {
+        "text": {
+         "text": "test.main.start.2",
+         "args": {
+          "n": {
+           "op": "??",
+           "args": [
+            {
+             "local": "b"
+            },
+            {
+             "lit": -1
+            }
+           ]
+          },
+          "d": {
+           "fn": "depth",
+           "args": []
+          }
+         }
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "goto",
+       "target": {
+        "node": "start"
+       }
+      }
+     ],
+     "op_hash": "d4e1a17969847c0f",
+     "ownHandlers": false
+    }
+   },
+   "bubble": [
+    {
+     "on": "test.bail",
+     "bind": null,
+     "guard": null,
+     "body": [
+      {
+       "op": "goto",
+       "target": {
+        "end": null
+       }
+      }
+     ],
+     "origin": "bubble",
+     "id": "test.main.h1"
+    }
+   ]
+  },
+  "test.shop": {
+   "params": [
+    {
+     "name": "price",
+     "type": "Int"
+    }
+   ],
+   "returns": "Int?",
+   "locals": [
+    {
+     "name": "paid",
+     "type": "Int",
+     "init": {
+      "lit": 0
+     }
+    }
+   ],
+   "entry": "ask",
+   "order": [
+    "ask"
+   ],
+   "nodes": {
+    "ask": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [],
+     "body": [
+      {
+       "op": "beat",
+       "type": "test.Say",
+       "fields": {
+        "text": {
+         "text": "test.shop.ask.1",
+         "args": {
+          "price": {
+           "local": "price"
+          }
+         }
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "choice",
+       "options": [
+        {
+         "label": {
+          "text": "test.shop.ask.2",
+          "args": {}
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "set",
+           "place": {
+            "root": {
+             "local": "paid"
+            },
+            "path": []
+           },
+           "operator": "=",
+           "value": {
+            "local": "price"
+           }
+          },
+          {
+           "op": "goto",
+           "target": {
+            "end": {
+             "local": "paid"
+            }
+           },
+           "via": "test.shop.ask.opt.1"
+          }
+         ],
+         "key": "test.shop.ask.opt.1"
+        },
+        {
+         "label": {
+          "text": "test.shop.ask.3",
+          "args": {}
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "end": null
+           },
+           "via": "test.shop.ask.opt.2"
+          }
+         ],
+         "key": "test.shop.ask.opt.2"
+        }
+       ]
+      }
+     ],
+     "op_hash": "64c044d07e3b6728",
+     "ownHandlers": false
+    }
+   },
+   "bubble": []
+  }
+ },
+ "strings": {
+  "test.main.start.1": {
+   "source": "got {n}",
+   "placeholders": [
+    "n"
+   ],
+   "context": {
+    "node": "start",
+    "file": "src/test.carto",
+    "line": 23
+   },
+   "hash": "a7f0c1"
+  },
+  "test.main.start.2": {
+   "source": "got {n}, depth {d}",
+   "placeholders": [
+    "d",
+    "n"
+   ],
+   "context": {
+    "node": "start",
+    "file": "src/test.carto",
+    "line": 25
+   },
+   "hash": "7b1f47"
+  },
+  "test.shop.ask.1": {
+   "source": "That is {price}",
+   "placeholders": [
+    "price"
+   ],
+   "context": {
+    "node": "ask",
+    "file": "src/test.carto",
+    "line": 10
+   },
+   "hash": "d406e7"
+  },
+  "test.shop.ask.2": {
+   "source": "Pay",
+   "placeholders": [],
+   "context": {
+    "node": "ask",
+    "file": "src/test.carto",
+    "line": 12
+   },
+   "hash": "723afa"
+  },
+  "test.shop.ask.3": {
+   "source": "Nah",
+   "placeholders": [],
+   "context": {
+    "node": "ask",
+    "file": "src/test.carto",
+    "line": 15
+   },
+   "hash": "0e9afc"
+  }
+ },
+ "entries": [
+  "test.main"
+ ],
+ "docs": {},
+ "migrations": [],
+ "runtime": {
+  "max_call_depth": 64,
+  "step_budget": 10000,
+  "settle_rounds": 32,
+  "max_tracks": 256
+ }
+}

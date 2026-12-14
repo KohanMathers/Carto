@@ -1,0 +1,886 @@
+[
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "start",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.start.1",
+      "args": {
+       "k": 2
+      }
+     }
+    }
+   },
+   {
+    "kind": "node",
+    "map": "test.worker",
+    "meta": {},
+    "node": "idle",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.high"
+   },
+   {
+    "kind": "node",
+    "map": "test.worker",
+    "meta": {},
+    "node": "idle",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.low"
+   },
+   {
+    "kind": "node",
+    "map": "test.helper",
+    "meta": {},
+    "node": "wait",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.keyed[a]"
+   },
+   {
+    "kind": "node",
+    "map": "test.helper",
+    "meta": {},
+    "node": "wait",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.keyed[b]"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.start.1",
+      "args": {
+       "k": 2
+      }
+     }
+    }
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.high"
+   },
+   {
+    "kind": "node",
+    "map": "test.worker",
+    "meta": {},
+    "node": "idle",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.low"
+   },
+   {
+    "kind": "node",
+    "map": "test.helper",
+    "meta": {},
+    "node": "wait",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.keyed[a]"
+   },
+   {
+    "kind": "node",
+    "map": "test.helper",
+    "meta": {},
+    "node": "wait",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.keyed[b]"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.start.1",
+      "args": {
+       "k": 2
+      }
+     }
+    }
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.high"
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.low"
+   },
+   {
+    "kind": "node",
+    "map": "test.helper",
+    "meta": {},
+    "node": "wait",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.keyed[a]"
+   },
+   {
+    "kind": "node",
+    "map": "test.helper",
+    "meta": {},
+    "node": "wait",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.keyed[b]"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.start.1",
+      "args": {
+       "k": 2
+      }
+     }
+    }
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.high"
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.low"
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[a]",
+    "until": true
+   },
+   {
+    "kind": "node",
+    "map": "test.helper",
+    "meta": {},
+    "node": "wait",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.keyed[b]"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.start.1",
+      "args": {
+       "k": 2
+      }
+     }
+    }
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.high"
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.low"
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[a]",
+    "until": true
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[b]",
+    "until": true
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [],
+    "joining": "test.low",
+    "kind": "waiting",
+    "track": "main"
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.high"
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.low"
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[a]",
+    "until": true
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[b]",
+    "until": true
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [],
+    "joining": "test.low",
+    "kind": "waiting",
+    "track": "main"
+   },
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "test.high",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.worker.idle.1",
+      "args": {
+       "t": "test.high"
+      }
+     }
+    }
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.low"
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[a]",
+    "until": true
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[b]",
+    "until": true
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [],
+    "joining": "test.low",
+    "kind": "waiting",
+    "track": "main"
+   },
+   {
+    "kind": "node",
+    "map": "test.worker",
+    "meta": {},
+    "node": "idle",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.high"
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.low"
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[a]",
+    "until": true
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[b]",
+    "until": true
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [],
+    "joining": "test.low",
+    "kind": "waiting",
+    "track": "main"
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.high"
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.low"
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[a]",
+    "until": true
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[b]",
+    "until": true
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [
+   {
+    "args": {
+     "n": 1
+    },
+    "event": "test.signal",
+    "from": "test.high",
+    "kind": "raised"
+   },
+   {
+    "args": {
+     "n": 2
+    },
+    "event": "test.signal",
+    "from": "test.low",
+    "kind": "raised"
+   }
+  ],
+  "pending": [
+   {
+    "events": [],
+    "joining": "test.low",
+    "kind": "waiting",
+    "track": "main"
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.high"
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.low"
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[a]",
+    "until": true
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[b]",
+    "until": true
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [],
+    "joining": "test.low",
+    "kind": "waiting",
+    "track": "main"
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.high"
+   },
+   {
+    "events": [
+     "test.tick",
+     "test.claim",
+     "test.signal"
+    ],
+    "kind": "waiting",
+    "track": "test.low"
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[a]",
+    "until": true
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[b]",
+    "until": true
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [
+   {
+    "args": {
+     "n": 3
+    },
+    "event": "test.signal",
+    "from": "test.high",
+    "kind": "raised"
+   },
+   {
+    "args": {
+     "n": 4
+    },
+    "event": "test.signal",
+    "from": "test.low",
+    "kind": "raised"
+   }
+  ],
+  "pending": [
+   {
+    "events": [],
+    "joining": "test.low",
+    "kind": "waiting",
+    "track": "main"
+   },
+   {
+    "kind": "node",
+    "map": "test.worker",
+    "meta": {},
+    "node": "finish",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.high"
+   },
+   {
+    "kind": "node",
+    "map": "test.worker",
+    "meta": {},
+    "node": "finish",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.low"
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[a]",
+    "until": true
+   },
+   {
+    "events": [],
+    "kind": "waiting",
+    "track": "test.keyed[b]",
+    "until": true
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [
+   {
+    "kind": "trackEnded",
+    "reason": "end",
+    "track": "test.high",
+    "value": 4
+   }
+  ],
+  "pending": [
+   {
+    "events": [],
+    "joining": "test.low",
+    "kind": "waiting",
+    "track": "main"
+   },
+   {
+    "kind": "node",
+    "map": "test.worker",
+    "meta": {},
+    "node": "finish",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.low"
+   },
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "test.keyed[a]",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.helper.wait.1",
+      "args": {
+       "name": "a"
+      }
+     }
+    }
+   },
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "test.keyed[b]",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.helper.wait.1",
+      "args": {
+       "name": "b"
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "events": [],
+    "joining": "test.low",
+    "kind": "waiting",
+    "track": "main"
+   },
+   {
+    "kind": "node",
+    "map": "test.worker",
+    "meta": {},
+    "node": "finish",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "test.low"
+   },
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "test.keyed[a]",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.helper.wait.1",
+      "args": {
+       "name": "a"
+      }
+     }
+    }
+   },
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "test.keyed[b]",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.helper.wait.1",
+      "args": {
+       "name": "b"
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [
+   {
+    "kind": "trackEnded",
+    "reason": "end",
+    "track": "test.low",
+    "value": 4
+   }
+  ],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.start.2",
+      "args": {
+       "v": 4
+      }
+     }
+    }
+   },
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "test.keyed[a]",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.helper.wait.1",
+      "args": {
+       "name": "a"
+      }
+     }
+    }
+   },
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "test.keyed[b]",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.helper.wait.1",
+      "args": {
+       "name": "b"
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [
+   {
+    "kind": "trackEnded",
+    "reason": "end",
+    "track": "test.keyed[a]",
+    "value": null
+   }
+  ],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.start.2",
+      "args": {
+       "v": 4
+      }
+     }
+    }
+   },
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "test.keyed[b]",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.helper.wait.1",
+      "args": {
+       "name": "b"
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": true,
+  "notices": [
+   {
+    "kind": "trackEnded",
+    "reason": "stopped",
+    "track": "test.keyed[b]",
+    "value": null
+   },
+   {
+    "kind": "trackEnded",
+    "reason": "end",
+    "track": "main",
+    "value": null
+   }
+  ],
+  "pending": []
+ }
+]

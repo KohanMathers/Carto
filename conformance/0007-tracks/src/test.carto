@@ -1,0 +1,48 @@
+pub type Say
+    text: Text
+
+event tick
+exclusive event claim
+event signal(n: Int)
+
+@shared
+pub state
+    ticks: Int = 0
+    done: Bool = false
+
+@priority(5)
+track high: worker
+track low: worker
+track keyed[String]: helper
+
+map worker -> Int
+    node idle
+        on tick
+            set ticks += 1
+            raise signal(n: ticks)
+            -> stay
+        on claim
+            Say("claimed by {t = current_track()}")
+            -> idle
+        on signal(n) if n >= 3 -> finish
+    node finish
+        set done = true
+        -> end(ticks)
+
+map helper(name: String)
+    node wait
+        await until done
+        Say("helper {name} sees done")
+        -> end
+
+pub map main
+    node start
+        spawn low
+        spawn high
+        spawn keyed["a"](name: "a")
+        spawn keyed["b"](name: "b")
+        Say("spawned {k = len(running_keys(keyed))}")
+        let r = join low
+        Say("low returned {v = r ?? -1}")
+        stop keyed[*]
+        -> end

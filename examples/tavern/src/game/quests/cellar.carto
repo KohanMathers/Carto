@@ -1,0 +1,43 @@
+module game.quests.cellar
+
+import game.items.{Item, items}
+import game.journal.JournalEntry
+
+event item_acquired(item: Item)
+event enemy_killed(kind: String)
+event entered_area(area: String)
+
+@background
+pub track cellar: cellar_rats
+
+pub state
+    rats_cleared: Bool = false
+    found_key: Bool = false
+
+pub map cellar_rats
+    local
+        rats_killed: Int = 0
+
+    node accepted
+        JournalEntry(quest: "cellar", state: active, text: "Greta asked me to deal with the rats in her cellar.")
+        on entered_area(a) if a == "tavern_cellar" -> hunting
+
+    group in_cellar
+        on enemy_killed(k) if k == "giant_rat"
+            set rats_killed += 1
+            branch
+                rats_killed >= 5 -> cleared
+                else             -> stay
+        on item_acquired(i) if i == items.old_key and not found_key
+            set found_key = true
+            JournalEntry(quest: "cellar", state: active, text: "A rusty key was hidden in the rats' nest.")
+            -> stay
+
+        node hunting
+            JournalEntry(quest: "cellar", state: active, text: "Kill the giant rats ({rats_killed}/5).")
+            await
+
+    node cleared
+        set rats_cleared = true
+        JournalEntry(quest: "cellar", state: done, text: "The cellar is clear. Greta will be pleased.")
+        -> end

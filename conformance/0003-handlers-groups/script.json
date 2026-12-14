@@ -1,0 +1,5 @@
+{ "root": "test.main", "seed": 1, "inputs": [
+  {"op":"step"}, {"op":"step"}, {"op":"send","event":"test.poke"}, {"op":"send","event":"test.next"}, {"op":"step"}, {"op":"step"},
+  {"op":"send","event":"test.hit","payload":{"dmg":3}}, {"op":"send","event":"test.hit","payload":{"dmg":7}}, {"op":"step"}, {"op":"step"},
+  {"op":"send","event":"test.back"}, {"op":"step"}, {"op":"step"}, {"op":"send","event":"test.next"}, {"op":"step"}, {"op":"step"},
+  {"op":"send","event":"test.nope"}, {"op":"send","event":"test.next"}, {"op":"step"}, {"op":"step"}, {"op":"send","event":"test.next"} ] }

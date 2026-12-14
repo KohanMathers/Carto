@@ -1,0 +1,12 @@
+module game.items
+
+pub type Item
+    name: Text
+    price: Int
+    stackable: Bool = true
+
+pub table items: Item
+    | id      | name          | price | stackable |
+    | ale     | "Ale"         | 5     | true      |
+    | rope    | "Rope (50ft)" | 12    | true      |
+    | old_key | "Rusty Key"   | 0     | false     |

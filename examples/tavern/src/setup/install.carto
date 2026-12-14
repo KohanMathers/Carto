@@ -1,0 +1,77 @@
+module setup.install
+
+import ui.{Step, Paragraph, Field, Error}
+import ui.templates.confirm
+
+pub type Config
+    path: String
+    shortcut: Bool = true
+    components: List<String> = ["core"]
+    telemetry: Bool = false
+
+event next
+event back
+event cancel
+event submit(values: Map<String, String>)
+
+extern query path_writable(path: String) -> Bool
+extern query disk_free_mb(path: String) -> Int
+extern action write_config(cfg: Config)
+
+pub map installer(defaults: Config) -> Config?
+    local
+        cfg: Config = defaults
+
+    on cancel -> confirm_cancel
+
+    use confirm as confirm_cancel(question: "Quit setup? Nothing has been installed yet.", yes: end, no: back)
+
+    group steps
+        on back -> back
+        on next -> next
+
+        node welcome: Step
+            title = "Welcome"
+            Paragraph("This wizard installs Acme Tools on your computer.")
+            await
+
+        node location: Step
+            title = "Install location"
+            Field("path", label: "Folder", kind: path, default: cfg.path)
+            Field("shortcut", label: "Create desktop shortcut", kind: checkbox, default: str(cfg.shortcut))
+            on submit(v) if not path_writable(v["path"])
+                Error("You don't have permission to write to that folder.")
+                -> self
+            on submit(v) if disk_free_mb(v["path"]) < 500
+                Error("At least 500 MB of free space is required.")
+                -> self
+            on submit(v)
+                set cfg.path = v["path"]
+                set cfg.shortcut = v["shortcut"] == "true"
+                -> next
+
+        node components: Step
+            title = "Components"
+            Field("docs", label: "Offline documentation", kind: checkbox)
+            Field("samples", label: "Sample projects", kind: checkbox)
+            on submit(v)
+                set cfg.components = ["core"]
+                set cfg.components += ["docs"] if v["docs"] == "true" else []
+                set cfg.components += ["samples"] if v["samples"] == "true" else []
+                -> next
+
+        node privacy: Step
+            title = "Privacy"
+            Paragraph("Help us improve by sending anonymous usage statistics?")
+            choice
+                > "Yes, send statistics"
+                    set cfg.telemetry = true
+                    -> next
+                > "No thanks" -> next
+
+        node summary: Step
+            title = "Ready to install"
+            Paragraph("Installing to {path = cfg.path} with {n = len(cfg.components), plural, one {# component} other {# components}}.")
+            on next
+                do write_config(cfg)
+                -> end(cfg)

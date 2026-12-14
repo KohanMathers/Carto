@@ -1,0 +1,26 @@
+module game.cast
+
+pub enum Mood = neutral | happy | angry | sad
+
+@display(name)
+pub type Speaker
+    name: Text
+    portrait: String?
+    color: String = "#ffffff"
+
+@say(speaker, text)
+pub type Line
+    speaker: Speaker
+    text: Text
+    mood: Mood = neutral
+
+pub type Narration
+    text: Text
+
+pub data greta: Speaker
+    name = "Greta"
+    portrait = "portraits/greta.png"
+    color = "#d9a441"
+
+pub data narrator: Speaker = Speaker(name: "")
+pub data player: Speaker = Speaker(name: "You")

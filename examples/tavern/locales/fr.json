@@ -1,0 +1,20 @@
+{
+  "locale": "fr",
+  "strings": {
+    "game.tavern.tavern.farewell.1": {
+      "text": "Bonne route, {name}.",
+      "source_hash": "8585ce",
+      "status": "translated"
+    },
+    "game.tavern.tavern.menu.1": {
+      "text": "Acheter une bi\u00e8re ({price}po)",
+      "source_hash": "61b1af",
+      "status": "translated"
+    },
+    "game.tavern.tavern.menu.8": {
+      "text": "Au revoir.",
+      "source_hash": "2b687d",
+      "status": "translated"
+    }
+  }
+}

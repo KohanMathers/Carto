@@ -1,0 +1,3 @@
+{ "root": "test.main", "seed": 1, "inputs": [
+  {"op":"step"}, {"op":"step"}, {"op":"step"}, {"op":"choose","index":0}, {"op":"step"}, {"op":"step"}, {"op":"step"},
+  {"op":"choose","index":1}, {"op":"step"}, {"op":"step"}, {"op":"step"}, {"op":"step"}, {"op":"send","event":"test.bail"} ] }

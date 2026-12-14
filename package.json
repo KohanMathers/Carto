@@ -1,0 +1,48 @@
+{
+  "name": "carto",
+  "version": "1.0.0",
+  "description": "Carto: a statically checked language for mapping flows (dialogue, wizards, quests). Compiler, runtime and toolchain.",
+  "type": "module",
+  "bin": {
+    "carto": "./bin/carto.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./runtime": {
+      "types": "./dist/runtime/index.d.ts",
+      "default": "./dist/runtime/index.js"
+    },
+    "./compiler": {
+      "types": "./dist/compiler/index.d.ts",
+      "default": "./dist/compiler/index.js"
+    },
+    "./schema": "./carto-ir-1.schema.json",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
+    "typecheck": "tsc -p .",
+    "test": "node --test test/",
+    "conformance": "node bin/carto.js conformance conformance",
+    "postpack": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  },
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "bin",
+    "carto-ir-1.schema.json",
+    "README.md"
+  ]
+}

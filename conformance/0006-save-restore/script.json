@@ -1,0 +1,4 @@
+{ "root": "test.main", "seed": 99, "inputs": [
+  {"op":"step"}, {"op":"save_restore"}, {"op":"step"}, {"op":"step"}, {"op":"save_restore"}, {"op":"send","event":"test.ping"},
+  {"op":"save_restore"}, {"op":"choose","index":0}, {"op":"step"}, {"op":"save_restore"}, {"op":"step"}, {"op":"step"}, {"op":"step"},
+  {"op":"save_restore"}, {"op":"choose","index":0}, {"op":"step"}, {"op":"step"} ] }

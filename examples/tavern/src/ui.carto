@@ -1,0 +1,28 @@
+module ui
+
+pub enum FieldKind
+    text
+    email
+    path
+    checkbox
+    @display("Drop-down")
+    select
+
+pub type Step
+    title: Text
+    subtitle: Text?
+
+pub type Prompt
+    text: Text
+
+pub type Paragraph
+    text: Text
+
+pub type Error
+    text: Text
+
+pub type Field
+    id: String
+    label: Text
+    kind: FieldKind = text
+    default: String = ""

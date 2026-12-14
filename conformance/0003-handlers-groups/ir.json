@@ -1,0 +1,473 @@
+{
+ "format": "carto-ir/1",
+ "project": {
+  "name": "0003-handlers-groups",
+  "version": "1.0.0"
+ },
+ "hash": "sha256:6302c95c2936f5f71deb4a7563e0801fbc78cc654d8d891e0793554c86bc5210",
+ "types": {
+  "test.Say": {
+   "kind": "record",
+   "fields": [
+    {
+     "name": "text",
+     "type": "Text"
+    }
+   ],
+   "attrs": {}
+  }
+ },
+ "enums": {},
+ "data": {},
+ "tables": {},
+ "state": [
+  {
+   "name": "test.hp",
+   "type": "Int",
+   "init": 10,
+   "pub": true
+  },
+  {
+   "name": "test.pokes",
+   "type": "Int",
+   "init": 0,
+   "pub": true
+  }
+ ],
+ "externs": {},
+ "events": {
+  "test.back": {
+   "params": [],
+   "exclusive": false
+  },
+  "test.hit": {
+   "params": [
+    {
+     "name": "dmg",
+     "type": "Int"
+    }
+   ],
+   "exclusive": false
+  },
+  "test.next": {
+   "params": [],
+   "exclusive": false
+  },
+  "test.poke": {
+   "params": [],
+   "exclusive": false
+  }
+ },
+ "tracks": {},
+ "maps": {
+  "test.main": {
+   "params": [],
+   "returns": null,
+   "locals": [],
+   "entry": "one",
+   "order": [
+    "one",
+    "two",
+    "three"
+   ],
+   "nodes": {
+    "one": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "test.next",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "node": "two"
+         }
+        }
+       ],
+       "origin": "group",
+       "id": "test.main.h1"
+      },
+      {
+       "on": "test.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "group",
+       "id": "test.main.h2"
+      },
+      {
+       "on": "test.hit",
+       "bind": [
+        "d"
+       ],
+       "guard": {
+        "op": ">",
+        "args": [
+         {
+          "local": "d"
+         },
+         {
+          "lit": 5
+         }
+        ]
+       },
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "self": true
+         }
+        }
+       ],
+       "origin": "group",
+       "id": "test.main.h3"
+      },
+      {
+       "on": "test.poke",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "set",
+         "place": {
+          "root": {
+           "var": "test.pokes"
+          },
+          "path": []
+         },
+         "operator": "+=",
+         "value": {
+          "lit": 1
+         },
+         "t": "Int"
+        },
+        {
+         "op": "goto",
+         "target": {
+          "stay": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "test.main.h4"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "test.Say",
+       "fields": {
+        "text": {
+         "text": "test.main.one.1",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "958bab24b4b8ef10",
+     "group": [
+      "steps"
+     ],
+     "ownHandlers": false
+    },
+    "two": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "test.hit",
+       "bind": [
+        "d"
+       ],
+       "guard": null,
+       "body": [
+        {
+         "op": "set",
+         "place": {
+          "root": {
+           "var": "test.hp"
+          },
+          "path": []
+         },
+         "operator": "-=",
+         "value": {
+          "local": "d"
+         },
+         "t": "Int"
+        },
+        {
+         "op": "goto",
+         "target": {
+          "stay": true
+         }
+        }
+       ],
+       "origin": "node",
+       "id": "test.main.h5"
+      },
+      {
+       "on": "test.next",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "node": "three"
+         }
+        }
+       ],
+       "origin": "group",
+       "id": "test.main.h1"
+      },
+      {
+       "on": "test.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "group",
+       "id": "test.main.h2"
+      },
+      {
+       "on": "test.poke",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "set",
+         "place": {
+          "root": {
+           "var": "test.pokes"
+          },
+          "path": []
+         },
+         "operator": "+=",
+         "value": {
+          "lit": 1
+         },
+         "t": "Int"
+        },
+        {
+         "op": "goto",
+         "target": {
+          "stay": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "test.main.h4"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "test.Say",
+       "fields": {
+        "text": {
+         "text": "test.main.two.1",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "e023a37551349884",
+     "group": [
+      "steps"
+     ],
+     "ownHandlers": true
+    },
+    "three": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "test.next",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "node",
+       "id": "test.main.h6"
+      },
+      {
+       "on": "test.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "group",
+       "id": "test.main.h2"
+      },
+      {
+       "on": "test.hit",
+       "bind": [
+        "d"
+       ],
+       "guard": {
+        "op": ">",
+        "args": [
+         {
+          "local": "d"
+         },
+         {
+          "lit": 5
+         }
+        ]
+       },
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "self": true
+         }
+        }
+       ],
+       "origin": "group",
+       "id": "test.main.h3"
+      },
+      {
+       "on": "test.poke",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "set",
+         "place": {
+          "root": {
+           "var": "test.pokes"
+          },
+          "path": []
+         },
+         "operator": "+=",
+         "value": {
+          "lit": 1
+         },
+         "t": "Int"
+        },
+        {
+         "op": "goto",
+         "target": {
+          "stay": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "test.main.h4"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "test.Say",
+       "fields": {
+        "text": {
+         "text": "test.main.three.1",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "db3841aa73a4bf67",
+     "group": [
+      "steps"
+     ],
+     "ownHandlers": true
+    }
+   },
+   "bubble": []
+  }
+ },
+ "strings": {
+  "test.main.one.1": {
+   "source": "one",
+   "placeholders": [],
+   "context": {
+    "node": "one",
+    "file": "src/test.carto",
+    "line": 24
+   },
+   "hash": "7692c3"
+  },
+  "test.main.three.1": {
+   "source": "three",
+   "placeholders": [],
+   "context": {
+    "node": "three",
+    "file": "src/test.carto",
+    "line": 33
+   },
+   "hash": "8b5b9d"
+  },
+  "test.main.two.1": {
+   "source": "two",
+   "placeholders": [],
+   "context": {
+    "node": "two",
+    "file": "src/test.carto",
+    "line": 27
+   },
+   "hash": "3fc4cc"
+  }
+ },
+ "entries": [
+  "test.main"
+ ],
+ "docs": {},
+ "migrations": [],
+ "runtime": {
+  "max_call_depth": 64,
+  "step_budget": 10000,
+  "settle_rounds": 32,
+  "max_tracks": 256
+ }
+}

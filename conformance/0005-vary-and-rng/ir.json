@@ -1,0 +1,433 @@
+{
+ "format": "carto-ir/1",
+ "project": {
+  "name": "0005-vary-and-rng",
+  "version": "1.0.0"
+ },
+ "hash": "sha256:49e5df0ecf71d51df01085dfda7516e696fae80db8b84287e847a54d465285d9",
+ "types": {
+  "test.Roll": {
+   "kind": "record",
+   "fields": [
+    {
+     "name": "a",
+     "type": "Int"
+    },
+    {
+     "name": "b",
+     "type": "Bool"
+    },
+    {
+     "name": "c",
+     "type": "String"
+    }
+   ],
+   "attrs": {}
+  },
+  "test.Say": {
+   "kind": "record",
+   "fields": [
+    {
+     "name": "text",
+     "type": "Text"
+    }
+   ],
+   "attrs": {}
+  }
+ },
+ "enums": {},
+ "data": {},
+ "tables": {},
+ "state": [],
+ "externs": {},
+ "events": {},
+ "tracks": {},
+ "maps": {
+  "test.main": {
+   "params": [],
+   "returns": null,
+   "locals": [],
+   "entry": "loop",
+   "order": [
+    "loop"
+   ],
+   "nodes": {
+    "loop": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [],
+     "body": [
+      {
+       "op": "beat",
+       "type": "test.Roll",
+       "fields": {
+        "a": {
+         "fn": "random_int",
+         "args": [
+          {
+           "lit": 1
+          },
+          {
+           "lit": 100
+          }
+         ]
+        },
+        "b": {
+         "fn": "chance",
+         "args": [
+          {
+           "lit": 0.5
+          }
+         ]
+        },
+        "c": {
+         "fn": "pick",
+         "args": [
+          {
+           "list": [
+            {
+             "lit": "x"
+            },
+            {
+             "lit": "y"
+            },
+            {
+             "lit": "z"
+            }
+           ]
+          }
+         ]
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "vary",
+       "key": "test.main.loop.v0",
+       "mode": "random",
+       "branches": [
+        {
+         "weight": 3,
+         "body": [
+          {
+           "op": "beat",
+           "type": "test.Say",
+           "fields": {
+            "text": {
+             "text": "test.main.loop.1",
+             "args": {}
+            }
+           },
+           "tags": [],
+           "meta": {}
+          }
+         ]
+        },
+        {
+         "weight": 1,
+         "body": [
+          {
+           "op": "beat",
+           "type": "test.Say",
+           "fields": {
+            "text": {
+             "text": "test.main.loop.2",
+             "args": {}
+            }
+           },
+           "tags": [],
+           "meta": {}
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "op": "vary",
+       "key": "test.main.loop.v1",
+       "mode": "shuffle",
+       "branches": [
+        {
+         "weight": 1,
+         "body": [
+          {
+           "op": "beat",
+           "type": "test.Say",
+           "fields": {
+            "text": {
+             "text": "test.main.loop.3",
+             "args": {}
+            }
+           },
+           "tags": [],
+           "meta": {}
+          }
+         ]
+        },
+        {
+         "weight": 1,
+         "body": [
+          {
+           "op": "beat",
+           "type": "test.Say",
+           "fields": {
+            "text": {
+             "text": "test.main.loop.4",
+             "args": {}
+            }
+           },
+           "tags": [],
+           "meta": {}
+          }
+         ]
+        },
+        {
+         "weight": 1,
+         "body": [
+          {
+           "op": "beat",
+           "type": "test.Say",
+           "fields": {
+            "text": {
+             "text": "test.main.loop.5",
+             "args": {}
+            }
+           },
+           "tags": [],
+           "meta": {}
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "op": "vary",
+       "key": "test.main.loop.v2",
+       "mode": "cycle",
+       "branches": [
+        {
+         "weight": 1,
+         "body": [
+          {
+           "op": "beat",
+           "type": "test.Say",
+           "fields": {
+            "text": {
+             "text": "test.main.loop.6",
+             "args": {}
+            }
+           },
+           "tags": [],
+           "meta": {}
+          }
+         ]
+        },
+        {
+         "weight": 1,
+         "body": [
+          {
+           "op": "beat",
+           "type": "test.Say",
+           "fields": {
+            "text": {
+             "text": "test.main.loop.7",
+             "args": {}
+            }
+           },
+           "tags": [],
+           "meta": {}
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "op": "vary",
+       "key": "test.main.loop.v3",
+       "mode": "once",
+       "branches": [
+        {
+         "weight": 1,
+         "body": [
+          {
+           "op": "beat",
+           "type": "test.Say",
+           "fields": {
+            "text": {
+             "text": "test.main.loop.8",
+             "args": {}
+            }
+           },
+           "tags": [],
+           "meta": {}
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "op": "choice",
+       "options": [
+        {
+         "label": {
+          "text": "test.main.loop.9",
+          "args": {}
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "loop"
+           },
+           "via": "test.main.loop.opt.1"
+          }
+         ],
+         "key": "test.main.loop.opt.1"
+        },
+        {
+         "label": {
+          "text": "test.main.loop.10",
+          "args": {}
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "end": null
+           },
+           "via": "test.main.loop.opt.2"
+          }
+         ],
+         "key": "test.main.loop.opt.2"
+        }
+       ]
+      }
+     ],
+     "op_hash": "44f72f88db77f10f",
+     "ownHandlers": false
+    }
+   },
+   "bubble": []
+  }
+ },
+ "strings": {
+  "test.main.loop.1": {
+   "source": "common",
+   "placeholders": [],
+   "context": {
+    "node": "loop",
+    "file": "src/test.carto",
+    "line": 13
+   },
+   "hash": "92a5dc"
+  },
+  "test.main.loop.10": {
+   "source": "stop",
+   "placeholders": [],
+   "context": {
+    "node": "loop",
+    "file": "src/test.carto",
+    "line": 26
+   },
+   "hash": "6c45cb"
+  },
+  "test.main.loop.2": {
+   "source": "rare",
+   "placeholders": [],
+   "context": {
+    "node": "loop",
+    "file": "src/test.carto",
+    "line": 14
+   },
+   "hash": "50270c"
+  },
+  "test.main.loop.3": {
+   "source": "s1",
+   "placeholders": [],
+   "context": {
+    "node": "loop",
+    "file": "src/test.carto",
+    "line": 16
+   },
+   "hash": "e8bc16"
+  },
+  "test.main.loop.4": {
+   "source": "s2",
+   "placeholders": [],
+   "context": {
+    "node": "loop",
+    "file": "src/test.carto",
+    "line": 17
+   },
+   "hash": "ad3288"
+  },
+  "test.main.loop.5": {
+   "source": "s3",
+   "placeholders": [],
+   "context": {
+    "node": "loop",
+    "file": "src/test.carto",
+    "line": 18
+   },
+   "hash": "41242b"
+  },
+  "test.main.loop.6": {
+   "source": "c1",
+   "placeholders": [],
+   "context": {
+    "node": "loop",
+    "file": "src/test.carto",
+    "line": 20
+   },
+   "hash": "d0f631"
+  },
+  "test.main.loop.7": {
+   "source": "c2",
+   "placeholders": [],
+   "context": {
+    "node": "loop",
+    "file": "src/test.carto",
+    "line": 21
+   },
+   "hash": "9c0abe"
+  },
+  "test.main.loop.8": {
+   "source": "o1",
+   "placeholders": [],
+   "context": {
+    "node": "loop",
+    "file": "src/test.carto",
+    "line": 23
+   },
+   "hash": "2352da"
+  },
+  "test.main.loop.9": {
+   "source": "again",
+   "placeholders": [],
+   "context": {
+    "node": "loop",
+    "file": "src/test.carto",
+    "line": 25
+   },
+   "hash": "b4c9e1"
+  }
+ },
+ "entries": [
+  "test.main"
+ ],
+ "docs": {},
+ "migrations": [],
+ "runtime": {
+  "max_call_depth": 64,
+  "step_budget": 10000,
+  "settle_rounds": 32,
+  "max_tracks": 256
+ }
+}

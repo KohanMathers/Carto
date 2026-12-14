@@ -1,0 +1,5 @@
+{ "root": "test.main", "seed": 1, "inputs": [
+  {"op":"step"}, {"op":"step","track":"test.high"}, {"op":"step","track":"test.low"}, {"op":"step","track":"test.keyed[a]"},
+  {"op":"step","track":"test.keyed[b]"}, {"op":"step"}, {"op":"send","event":"test.claim"}, {"op":"step","track":"test.high"},
+  {"op":"step","track":"test.high"}, {"op":"send","event":"test.tick"}, {"op":"save_restore"}, {"op":"send","event":"test.tick"},
+  {"op":"step","track":"test.high"}, {"op":"save_restore"}, {"op":"step","track":"test.low"}, {"op":"step","track":"test.keyed[a]"}, {"op":"step"} ] }

@@ -1,0 +1,301 @@
+[
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "start",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.shop",
+    "meta": {},
+    "node": "ask",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.shop.ask.1",
+      "args": {
+       "price": 4
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.shop.ask.2",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.shop.ask.3",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.start.1",
+      "args": {
+       "n": 4
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.shop",
+    "meta": {},
+    "node": "ask",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.shop.ask.1",
+      "args": {
+       "price": 9
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.shop.ask.2",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.shop.ask.3",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.start.2",
+      "args": {
+       "d": 1,
+       "n": -1
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "start",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.shop",
+    "meta": {},
+    "node": "ask",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.shop.ask.1",
+      "args": {
+       "price": 4
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.shop.ask.2",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.shop.ask.3",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": true,
+  "notices": [
+   {
+    "kind": "trackEnded",
+    "reason": "end",
+    "track": "main",
+    "value": null
+   }
+  ],
+  "pending": []
+ }
+]

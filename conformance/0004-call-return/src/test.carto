@@ -1,0 +1,26 @@
+pub type Say
+    text: Text
+
+event bail
+
+map shop(price: Int) -> Int?
+    local
+        paid: Int = 0
+    node ask
+        Say("That is {price}")
+        choice
+            > "Pay"
+                set paid = price
+                -> end(paid)
+            > "Nah" -> end
+
+pub map main
+    @bubble
+    on bail -> end
+
+    node start
+        let a = call shop(price: 4)
+        Say("got {n = a ?? -1}")
+        let b = call shop(price: 9)
+        Say("got {n = b ?? -1}, depth {d = depth()}")
+        -> start

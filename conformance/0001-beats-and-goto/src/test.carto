@@ -1,0 +1,16 @@
+pub type Say
+    text: Text
+
+pub state
+    n: Int = 0
+
+pub map main
+    node a
+        Say("first")
+        set n += 1
+        Say("n is {n}")
+        -> b
+    node b
+        Say("second") if n > 0
+        Say("hidden") if n > 5
+        -> end

@@ -1,0 +1,35 @@
+pub type Say
+    text: Text
+
+event next
+event back
+event poke
+event hit(dmg: Int)
+
+pub state
+    pokes: Int = 0
+    hp: Int = 10
+
+pub map main
+    on poke
+        set pokes += 1
+        -> stay
+
+    group steps
+        on next -> next
+        on back -> back
+        on hit(d) if d > 5 -> self
+
+        node one
+            Say("one")
+            await
+        node two
+            Say("two")
+            on hit(d)
+                set hp -= d
+                -> stay
+            await
+        node three
+            Say("three")
+            on next -> end
+            await

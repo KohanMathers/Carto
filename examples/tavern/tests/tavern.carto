@@ -1,0 +1,70 @@
+import game.tavern.{tavern, gold, reputation, heard_rats, knows_greta}
+import game.cast.{Line, Narration, greta}
+import game.quests.cellar.{cellar, rats_cleared, enemy_killed, entered_area, item_acquired, found_key}
+import game.items.items
+import game.tavern.{leave, play_sfx, player_level, quest_accepted}
+
+test "buying an ale costs 5 gold"
+    start tavern with gold = 20, knows_greta = true, seed = 1
+    expect beat Narration(text: "Warm light*")
+    expect beat Line(speaker: greta)
+    expect choices ["Buy an ale (5g)", "Who are you?", "[Intimidate]*", "Goodbye."]
+    choose "Buy an ale*"
+    expect action play_sfx("coin")
+    expect beat Line(speaker: greta, text: "Coming right up.")
+    expect gold == 15
+    expect at menu
+
+test "ale is disabled when broke"
+    start tavern with gold = 0
+    expect choice "Buy an ale*" disabled
+
+test "leaving works from anywhere"
+    start tavern
+    send leave
+    expect ended
+
+test "rumors need reputation"
+    mock query player_level() = 10
+    start tavern with reputation = 10
+    expect choice "Heard any rumors?"
+
+test "once options disappear"
+    start tavern
+    choose "Who are you?"
+    expect beat Line(speaker: greta, mood: sad)
+    expect choices ["Buy an ale (5g)", "[Intimidate]*", "Goodbye."]
+
+test "intimidation needs level 5"
+    mock query player_level() = 2
+    start tavern
+    expect choice "[Intimidate]*" disabled
+
+test "the cellar quest runs on a background track"
+    start tavern with heard_rats = true, reputation = 10, seed = 7
+    choose "Heard any rumors?"
+    choose "I'll deal with them."
+    expect raised quest_accepted(quest: "cellar")
+    expect running cellar
+    expect cellar at accepted
+    send entered_area(area: "tavern_cellar")
+    expect cellar at hunting
+    send item_acquired(item: items.old_key)
+    expect found_key
+    send enemy_killed(kind: "giant_rat")
+    send enemy_killed(kind: "giant_rat")
+    send enemy_killed(kind: "giant_rat")
+    send enemy_killed(kind: "giant_rat")
+    expect not rats_cleared
+    send enemy_killed(kind: "giant_rat")
+    expect rats_cleared
+    expect not running cellar
+    expect beat Line(speaker: greta, text: "You cleared the cellar!*")
+    expect gold == 70
+    expect at menu
+
+test "goodbye"
+    start tavern with reputation = -3
+    choose "Goodbye."
+    expect beat Line(speaker: greta, mood: angry)
+    expect ended

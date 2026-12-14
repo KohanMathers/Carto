@@ -1,0 +1,44 @@
+import setup.install.{installer, Config, next, back, cancel, submit, path_writable, disk_free_mb, write_config}
+import ui.{Paragraph, Error}
+
+test "the happy path returns the config"
+    mock query path_writable(_) = true
+    mock query disk_free_mb(_) = 2000
+    start installer(defaults: Config(path: "/opt/acme"))
+    expect beat Paragraph(text: "This wizard*")
+    send next
+    expect at location
+    send submit(values: {"path": "/usr/local/acme", "shortcut": "false"})
+    expect at components
+    send submit(values: {"docs": "true", "samples": "false"})
+    expect at privacy
+    choose "No thanks"
+    expect at summary
+    expect beat Paragraph(text: "Installing to /usr/local/acme with 2 components.")
+    send next
+    expect action write_config(Config(path: "/usr/local/acme", shortcut: false, components: ["core", "docs"]))
+    expect ended Config(path: "/usr/local/acme", shortcut: false, components: ["core", "docs"])
+
+test "an unwritable folder shows an error and stays"
+    mock query path_writable(_) = false
+    start installer(defaults: Config(path: "/opt/acme"))
+    send next
+    send submit(values: {"path": "/root", "shortcut": "true"})
+    expect beat Error(text: "You don't have permission*")
+    expect at location
+
+test "cancel asks for confirmation, and No goes back"
+    start installer(defaults: Config(path: "/opt/acme"))
+    send next
+    send cancel
+    expect at confirm_cancel.ask
+    choose "No"
+    expect at location
+    send cancel
+    choose "Yes"
+    expect ended none
+
+test "back from the first step ends the wizard"
+    start installer(defaults: Config(path: "/x"))
+    send back
+    expect ended

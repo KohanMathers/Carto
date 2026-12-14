@@ -1,0 +1,362 @@
+{
+ "format": "carto-ir/1",
+ "project": {
+  "name": "0002-choices",
+  "version": "1.0.0"
+ },
+ "hash": "sha256:1029836a65f24debef8b9d40ebd25e3aa32ba475049f8f6774fe465e1b64ad84",
+ "types": {
+  "test.Say": {
+   "kind": "record",
+   "fields": [
+    {
+     "name": "text",
+     "type": "Text"
+    }
+   ],
+   "attrs": {}
+  }
+ },
+ "enums": {},
+ "data": {},
+ "tables": {},
+ "state": [
+  {
+   "name": "test.gold",
+   "type": "Int",
+   "init": 3,
+   "pub": true
+  }
+ ],
+ "externs": {},
+ "events": {},
+ "tracks": {},
+ "maps": {
+  "test.main": {
+   "params": [],
+   "returns": null,
+   "locals": [],
+   "entry": "menu",
+   "order": [
+    "menu",
+    "fallback_test",
+    "done"
+   ],
+   "nodes": {
+    "menu": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [],
+     "body": [
+      {
+       "op": "choice",
+       "options": [
+        {
+         "label": {
+          "text": "test.main.menu.1",
+          "args": {}
+         },
+         "enabled": {
+          "op": ">=",
+          "args": [
+           {
+            "var": "test.gold"
+           },
+           {
+            "lit": 5
+           }
+          ]
+         },
+         "reason": {
+          "text": "test.main.menu.2",
+          "args": {}
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "menu"
+           },
+           "via": "test.main.menu.opt.1"
+          }
+         ],
+         "key": "test.main.menu.opt.1"
+        },
+        {
+         "label": {
+          "text": "test.main.menu.3",
+          "args": {}
+         },
+         "once_key": "test.main.menu.opt.2",
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "menu"
+           },
+           "via": "test.main.menu.opt.2"
+          }
+         ],
+         "key": "test.main.menu.opt.2"
+        },
+        {
+         "label": {
+          "text": "test.main.menu.4",
+          "args": {}
+         },
+         "visible": {
+          "op": ">",
+          "args": [
+           {
+            "var": "test.gold"
+           },
+           {
+            "lit": 100
+           }
+          ]
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "menu"
+           },
+           "via": "test.main.menu.opt.3"
+          }
+         ],
+         "key": "test.main.menu.opt.3"
+        },
+        {
+         "label": {
+          "text": "test.main.menu.5",
+          "args": {}
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "set",
+           "place": {
+            "root": {
+             "var": "test.gold"
+            },
+            "path": []
+           },
+           "operator": "+=",
+           "value": {
+            "lit": 2
+           },
+           "t": "Int"
+          },
+          {
+           "op": "goto",
+           "target": {
+            "node": "menu"
+           },
+           "via": "test.main.menu.opt.4"
+          }
+         ],
+         "key": "test.main.menu.opt.4"
+        },
+        {
+         "label": {
+          "text": "test.main.menu.6",
+          "args": {}
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "fallback_test"
+           },
+           "via": "test.main.menu.opt.5"
+          }
+         ],
+         "key": "test.main.menu.opt.5"
+        }
+       ]
+      }
+     ],
+     "op_hash": "c0ad32ecfb7e6a1b",
+     "ownHandlers": false
+    },
+    "fallback_test": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [],
+     "body": [
+      {
+       "op": "choice",
+       "options": [
+        {
+         "label": {
+          "text": "test.main.fallback_test.1",
+          "args": {}
+         },
+         "once_key": "test.main.fallback_test.opt.1",
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "fallback_test"
+           },
+           "via": "test.main.fallback_test.opt.1"
+          }
+         ],
+         "key": "test.main.fallback_test.opt.1"
+        }
+       ],
+       "fallback": [
+        {
+         "op": "goto",
+         "target": {
+          "node": "done"
+         }
+        }
+       ]
+      }
+     ],
+     "op_hash": "acee44d933eee9d1",
+     "ownHandlers": false
+    },
+    "done": {
+     "kind": null,
+     "payload": {},
+     "tags": [],
+     "meta": {},
+     "handlers": [],
+     "body": [
+      {
+       "op": "beat",
+       "type": "test.Say",
+       "fields": {
+        "text": {
+         "text": "test.main.done.1",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "goto",
+       "target": {
+        "end": null
+       }
+      }
+     ],
+     "op_hash": "1013e4018f377977",
+     "ownHandlers": false
+    }
+   },
+   "bubble": []
+  }
+ },
+ "strings": {
+  "test.main.done.1": {
+   "source": "bye",
+   "placeholders": [],
+   "context": {
+    "node": "done",
+    "file": "src/test.carto",
+    "line": 23
+   },
+   "hash": "b49f42"
+  },
+  "test.main.fallback_test.1": {
+   "source": "Only once",
+   "placeholders": [],
+   "context": {
+    "node": "fallback_test",
+    "file": "src/test.carto",
+    "line": 20
+   },
+   "hash": "531e1c"
+  },
+  "test.main.menu.1": {
+   "source": "Buy",
+   "placeholders": [],
+   "context": {
+    "node": "menu",
+    "file": "src/test.carto",
+    "line": 10
+   },
+   "hash": "64e3cb"
+  },
+  "test.main.menu.2": {
+   "source": "Too poor",
+   "placeholders": [],
+   "context": {
+    "node": "menu",
+    "file": "src/test.carto",
+    "line": 10
+   },
+   "hash": "04c439"
+  },
+  "test.main.menu.3": {
+   "source": "Ask",
+   "placeholders": [],
+   "context": {
+    "node": "menu",
+    "file": "src/test.carto",
+    "line": 12
+   },
+   "hash": "b8c209"
+  },
+  "test.main.menu.4": {
+   "source": "Secret",
+   "placeholders": [],
+   "context": {
+    "node": "menu",
+    "file": "src/test.carto",
+    "line": 13
+   },
+   "hash": "7e32a7"
+  },
+  "test.main.menu.5": {
+   "source": "Earn",
+   "placeholders": [],
+   "context": {
+    "node": "menu",
+    "file": "src/test.carto",
+    "line": 14
+   },
+   "hash": "a697f9"
+  },
+  "test.main.menu.6": {
+   "source": "Leave",
+   "placeholders": [],
+   "context": {
+    "node": "menu",
+    "file": "src/test.carto",
+    "line": 17
+   },
+   "hash": "fc6e4a"
+  }
+ },
+ "entries": [
+  "test.main"
+ ],
+ "docs": {},
+ "migrations": [],
+ "runtime": {
+  "max_call_depth": 64,
+  "step_budget": 10000,
+  "settle_rounds": 32,
+  "max_tracks": 256
+ }
+}

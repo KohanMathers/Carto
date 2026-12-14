@@ -1,0 +1,669 @@
+[
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "loop",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Roll",
+    "value": {
+     "$type": "test.Roll",
+     "a": 70,
+     "b": false,
+     "c": "y"
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.1",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.3",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.6",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.8",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.loop.9",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.loop.10",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "loop",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Roll",
+    "value": {
+     "$type": "test.Roll",
+     "a": 40,
+     "b": true,
+     "c": "y"
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.1",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.5",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.7",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.loop.9",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.loop.10",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "loop",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Roll",
+    "value": {
+     "$type": "test.Roll",
+     "a": 64,
+     "b": false,
+     "c": "x"
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.1",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.4",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.6",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.loop.9",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.loop.10",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "loop",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Roll",
+    "value": {
+     "$type": "test.Roll",
+     "a": 57,
+     "b": true,
+     "c": "y"
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.1",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.5",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.7",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.loop.9",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.loop.10",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "loop",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Roll",
+    "value": {
+     "$type": "test.Roll",
+     "a": 27,
+     "b": true,
+     "c": "y"
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.1",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.3",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.loop.6",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.loop.9",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.loop.10",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": true,
+  "notices": [
+   {
+    "kind": "trackEnded",
+    "reason": "end",
+    "track": "main",
+    "value": null
+   }
+  ],
+  "pending": []
+ }
+]

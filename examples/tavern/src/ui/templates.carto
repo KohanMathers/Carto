@@ -1,0 +1,10 @@
+module ui.templates
+
+import ui.Prompt
+
+pub template confirm(question: Text, yes: Target, no: Target)
+    node ask: Prompt
+        text = question
+        choice
+            > "Yes" -> yes
+            > "No" -> no

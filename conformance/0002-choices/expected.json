@@ -1,0 +1,472 @@
+[
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "menu",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": false,
+      "index": 0,
+      "label": {
+       "$text": "test.main.menu.1",
+       "args": {}
+      },
+      "meta": {},
+      "reason": {
+       "$text": "test.main.menu.2",
+       "args": {}
+      },
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.menu.3",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 2,
+      "label": {
+       "$text": "test.main.menu.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 3,
+      "label": {
+       "$text": "test.main.menu.6",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [
+   {
+    "kind": "rejected",
+    "reason": "choose: option 0 is disabled"
+   }
+  ],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": false,
+      "index": 0,
+      "label": {
+       "$text": "test.main.menu.1",
+       "args": {}
+      },
+      "meta": {},
+      "reason": {
+       "$text": "test.main.menu.2",
+       "args": {}
+      },
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.menu.3",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 2,
+      "label": {
+       "$text": "test.main.menu.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 3,
+      "label": {
+       "$text": "test.main.menu.6",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "menu",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": false,
+      "index": 0,
+      "label": {
+       "$text": "test.main.menu.1",
+       "args": {}
+      },
+      "meta": {},
+      "reason": {
+       "$text": "test.main.menu.2",
+       "args": {}
+      },
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.menu.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 2,
+      "label": {
+       "$text": "test.main.menu.6",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "menu",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.menu.1",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.menu.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 2,
+      "label": {
+       "$text": "test.main.menu.6",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "menu",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.menu.1",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.menu.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 2,
+      "label": {
+       "$text": "test.main.menu.6",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [
+   {
+    "kind": "rejected",
+    "reason": "choose: option 7 is out of range"
+   }
+  ],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.menu.1",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 1,
+      "label": {
+       "$text": "test.main.menu.5",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     },
+     {
+      "enabled": true,
+      "index": 2,
+      "label": {
+       "$text": "test.main.menu.6",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "fallback_test",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "choices",
+    "options": [
+     {
+      "enabled": true,
+      "index": 0,
+      "label": {
+       "$text": "test.main.fallback_test.1",
+       "args": {}
+      },
+      "meta": {},
+      "tags": []
+     }
+    ],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "fallback_test",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "node",
+    "map": "test.main",
+    "meta": {},
+    "node": "done",
+    "nodeKind": null,
+    "payload": {},
+    "tags": [],
+    "track": "main"
+   }
+  ]
+ },
+ {
+  "ended": false,
+  "notices": [],
+  "pending": [
+   {
+    "kind": "beat",
+    "meta": {},
+    "tags": [],
+    "track": "main",
+    "type": "test.Say",
+    "value": {
+     "$type": "test.Say",
+     "text": {
+      "$text": "test.main.done.1",
+      "args": {}
+     }
+    }
+   }
+  ]
+ },
+ {
+  "ended": true,
+  "notices": [
+   {
+    "kind": "trackEnded",
+    "reason": "end",
+    "track": "main",
+    "value": null
+   }
+  ],
+  "pending": []
+ },
+ {
+  "ended": true,
+  "notices": [
+   {
+    "kind": "rejected",
+    "reason": "the session has ended"
+   }
+  ],
+  "pending": []
+ }
+]

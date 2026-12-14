@@ -1,0 +1,20 @@
+[project]
+name = "tavern-demo"
+version = "1.0.0"
+src = "src"
+
+[build]
+out = "build/tavern-demo.carto.json"
+entries = ["game.tavern.tavern", "setup.install.installer"]
+profile = "strict"
+
+[locales]
+source = "en"
+targets = ["fr"]
+dir = "locales"
+
+[runtime]
+max_call_depth = 64
+step_budget = 10000
+settle_rounds = 32
+max_tracks = 256

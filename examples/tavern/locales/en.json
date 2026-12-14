@@ -1,0 +1,265 @@
+{
+  "locale": "en",
+  "strings": {
+    "game.cast.greta.name": {
+      "text": "Greta",
+      "source_hash": "ace200",
+      "status": "source"
+    },
+    "game.cast.narrator.name": {
+      "text": "",
+      "source_hash": "e3b0c4",
+      "status": "source"
+    },
+    "game.cast.player.name": {
+      "text": "You",
+      "source_hash": "08b041",
+      "status": "source"
+    },
+    "game.items.items.ale.name": {
+      "text": "Ale",
+      "source_hash": "43eb10",
+      "status": "source"
+    },
+    "game.items.items.old_key.name": {
+      "text": "Rusty Key",
+      "source_hash": "150b3b",
+      "status": "source"
+    },
+    "game.items.items.rope.name": {
+      "text": "Rope (50ft)",
+      "source_hash": "846511",
+      "status": "source"
+    },
+    "game.quests.cellar.cellar_rats.accepted.1": {
+      "text": "Greta asked me to deal with the rats in her cellar.",
+      "source_hash": "99c1c6",
+      "status": "source"
+    },
+    "game.quests.cellar.cellar_rats.cleared.1": {
+      "text": "The cellar is clear. Greta will be pleased.",
+      "source_hash": "c2451f",
+      "status": "source"
+    },
+    "game.quests.cellar.cellar_rats.hunting.1": {
+      "text": "Kill the giant rats ({rats_killed}/5).",
+      "source_hash": "b33e03",
+      "status": "source"
+    },
+    "game.quests.cellar.cellar_rats.in_cellar.1": {
+      "text": "A rusty key was hidden in the rats' nest.",
+      "source_hash": "0733c8",
+      "status": "source"
+    },
+    "game.tavern.tavern.about.1": {
+      "text": "Greta. I've run this place for twenty years.",
+      "source_hash": "a35cd2",
+      "status": "source"
+    },
+    "game.tavern.tavern.about.2": {
+      "text": "Since my husband passed.",
+      "source_hash": "be59ea",
+      "status": "source"
+    },
+    "game.tavern.tavern.entry.1": {
+      "text": "Warm light and the smell of bread.",
+      "source_hash": "da2e38",
+      "status": "source"
+    },
+    "game.tavern.tavern.entry.2": {
+      "text": "Back again?",
+      "source_hash": "ddf732",
+      "status": "source"
+    },
+    "game.tavern.tavern.entry.3": {
+      "text": "The usual?",
+      "source_hash": "ae6d19",
+      "status": "source"
+    },
+    "game.tavern.tavern.entry.4": {
+      "text": "Welcome, stranger. First time in Millbrook?",
+      "source_hash": "fea133",
+      "status": "source"
+    },
+    "game.tavern.tavern.farewell.1": {
+      "text": "Safe roads, {name}.",
+      "source_hash": "8585ce",
+      "status": "source"
+    },
+    "game.tavern.tavern.farewell.2": {
+      "text": "And don't come back.",
+      "source_hash": "48c671",
+      "status": "source"
+    },
+    "game.tavern.tavern.menu.1": {
+      "text": "Buy an ale ({price}g)",
+      "source_hash": "61b1af",
+      "status": "source"
+    },
+    "game.tavern.tavern.menu.2": {
+      "text": "Not enough gold",
+      "source_hash": "5f1686",
+      "status": "source"
+    },
+    "game.tavern.tavern.menu.3": {
+      "text": "Coming right up.",
+      "source_hash": "3881d1",
+      "status": "source"
+    },
+    "game.tavern.tavern.menu.4": {
+      "text": "Who are you?",
+      "source_hash": "804958",
+      "status": "source"
+    },
+    "game.tavern.tavern.menu.5": {
+      "text": "Heard any rumors?",
+      "source_hash": "98d922",
+      "status": "source"
+    },
+    "game.tavern.tavern.menu.6": {
+      "text": "[Intimidate] Tell me what you know.",
+      "source_hash": "5609fb",
+      "status": "source"
+    },
+    "game.tavern.tavern.menu.7": {
+      "text": "Level 5",
+      "source_hash": "0d0e64",
+      "status": "source"
+    },
+    "game.tavern.tavern.menu.8": {
+      "text": "Goodbye.",
+      "source_hash": "2b687d",
+      "status": "source"
+    },
+    "game.tavern.tavern.rats_offer.1": {
+      "text": "I'll deal with them.",
+      "source_hash": "eeb4cc",
+      "status": "source"
+    },
+    "game.tavern.tavern.rats_offer.2": {
+      "text": "Bless you.",
+      "source_hash": "d85031",
+      "status": "source"
+    },
+    "game.tavern.tavern.rats_offer.3": {
+      "text": "Not my problem.",
+      "source_hash": "6fae59",
+      "status": "source"
+    },
+    "game.tavern.tavern.reward.1": {
+      "text": "You cleared the cellar! Here, take this.",
+      "source_hash": "aa761d",
+      "status": "source"
+    },
+    "game.tavern.tavern.rumors.1": {
+      "text": "Nothing much. Quiet week.",
+      "source_hash": "7580c9",
+      "status": "source"
+    },
+    "game.tavern.tavern.rumors.2": {
+      "text": "Rats in the cellar again. Big ones.",
+      "source_hash": "a7f0f0",
+      "status": "source"
+    },
+    "setup.install.installer.components.1": {
+      "text": "Components",
+      "source_hash": "a150ce",
+      "status": "source"
+    },
+    "setup.install.installer.components.2": {
+      "text": "Offline documentation",
+      "source_hash": "a2eb4f",
+      "status": "source"
+    },
+    "setup.install.installer.components.3": {
+      "text": "Sample projects",
+      "source_hash": "063daf",
+      "status": "source"
+    },
+    "setup.install.installer.confirm_cancel.ask.1": {
+      "text": "Quit setup? Nothing has been installed yet.",
+      "source_hash": "700c16",
+      "status": "source"
+    },
+    "setup.install.installer.confirm_cancel.ask.2": {
+      "text": "Yes",
+      "source_hash": "85a39a",
+      "status": "source"
+    },
+    "setup.install.installer.confirm_cancel.ask.3": {
+      "text": "No",
+      "source_hash": "1ea442",
+      "status": "source"
+    },
+    "setup.install.installer.location.1": {
+      "text": "Install location",
+      "source_hash": "af4789",
+      "status": "source"
+    },
+    "setup.install.installer.location.2": {
+      "text": "Folder",
+      "source_hash": "74ccd4",
+      "status": "source"
+    },
+    "setup.install.installer.location.3": {
+      "text": "Create desktop shortcut",
+      "source_hash": "bf2f4a",
+      "status": "source"
+    },
+    "setup.install.installer.location.4": {
+      "text": "You don't have permission to write to that folder.",
+      "source_hash": "007e44",
+      "status": "source"
+    },
+    "setup.install.installer.location.5": {
+      "text": "At least 500 MB of free space is required.",
+      "source_hash": "4423a8",
+      "status": "source"
+    },
+    "setup.install.installer.privacy.1": {
+      "text": "Privacy",
+      "source_hash": "54a57c",
+      "status": "source"
+    },
+    "setup.install.installer.privacy.2": {
+      "text": "Help us improve by sending anonymous usage statistics?",
+      "source_hash": "9c2a0c",
+      "status": "source"
+    },
+    "setup.install.installer.privacy.3": {
+      "text": "Yes, send statistics",
+      "source_hash": "04c2c1",
+      "status": "source"
+    },
+    "setup.install.installer.privacy.4": {
+      "text": "No thanks",
+      "source_hash": "497807",
+      "status": "source"
+    },
+    "setup.install.installer.summary.1": {
+      "text": "Ready to install",
+      "source_hash": "bda18b",
+      "status": "source"
+    },
+    "setup.install.installer.summary.2": {
+      "text": "Installing to {path} with {n, plural, one {# component} other {# components}}.",
+      "source_hash": "be728b",
+      "status": "source"
+    },
+    "setup.install.installer.welcome.1": {
+      "text": "Welcome",
+      "source_hash": "0e2226",
+      "status": "source"
+    },
+    "setup.install.installer.welcome.2": {
+      "text": "This wizard installs Acme Tools on your computer.",
+      "source_hash": "26b379",
+      "status": "source"
+    },
+    "ui.FieldKind.select": {
+      "text": "Drop-down",
+      "source_hash": "e9be5b",
+      "status": "source"
+    }
+  }
+}
