@@ -36,11 +36,9 @@ jobs:
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - name: Install dependencies
-        working-directory: js-ts
-        run: npm ci
+        run: npm build
 
       - name: Build and publish to npm
-        working-directory: js-ts
         run: npm publish
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
