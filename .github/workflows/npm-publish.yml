@@ -1,0 +1,46 @@
+name: Deploy to npm
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    name: Release to npm
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          registry-url: 'https://registry.npmjs.org'
+
+      - name: Validate release secrets
+        run: |
+          required=(
+            NPM_TOKEN
+          )
+          for name in "${required[@]}"; do
+            if [ -z "${!name}" ]; then
+              echo "ERROR: Missing required secret: $name"
+              exit 1
+            fi
+          done
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - name: Install dependencies
+        working-directory: js-ts
+        run: npm ci
+
+      - name: Build and publish to npm
+        working-directory: js-ts
+        run: npm publish
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
